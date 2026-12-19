@@ -2,9 +2,9 @@
 cask "noteboard" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.9.10"
-  sha256 arm:   "d8643b5c4d92bf43f0a67104a2cddb3ed9e1b5a541e70da3289de3bcaaf365f1",
-         intel: "e8bed3e3dabf2c1eb32a3233170c5ba30ec97a8cc992737647db2c16dc28f5ad"
+  version "0.9.11"
+  sha256 arm:   "1f15c7546781ab085d80e7881f44e25bf9f5c97ba5cdf87674ea3a7ec69fbb2e",
+         intel: "c7be71d8a39bd7490861b36a6c7df211f2a132a8c07663fe9dc8a00dbdfec8da"
 
   url "https://github.com/CrazyFigure/NoteBoard/releases/download/v#{version}/NoteBoard_#{version}_#{arch}.dmg"
   name "NoteBoard"
